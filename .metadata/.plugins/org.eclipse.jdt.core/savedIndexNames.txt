@@ -1,0 +1,1 @@
+INDEX VERSION 1.134+D:\1-SEM (odd)\java\ScientificCalculator-main\ScientificCalculator-main\.metadata\.plugins\org.eclipse.jdt.core
